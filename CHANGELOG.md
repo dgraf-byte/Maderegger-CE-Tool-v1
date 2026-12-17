@@ -60,3 +60,9 @@
 - Dokumentenstatus und Export verwenden dieselbe Validierung einschließlich begründeter Gruppenausschlüsse.
 - Keine Exportfreigabe ohne Maschinenart oder verbleibende relevante Gefährdungen.
 - Anhang-III-Pilotliste bleibt ausdrücklich unvollständig; keine CE-Freigabe.
+
+
+## M3.5.0 – Vorläufige Gefährdungszuordnung
+- Pilotmatrix um drei Prüfpunkte erweitert; bestehende IDs und Eingaben bleiben erhalten.
+- Aufklappbare Gefährdungsvorschläge mit Antwort- und Filterstatus, ohne automatische Erfüllungsentscheidung.
+- Amtlicher Rechtstext verlinkt; vollständige rechtliche Verifizierung und Untergliederung noch offen.
