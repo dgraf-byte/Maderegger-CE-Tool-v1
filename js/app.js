@@ -4,7 +4,7 @@ import{initProject,renderProjectList}from'./project.js';
 import{renderDashboard}from'./dashboard.js';
 import{initRisk,renderRisk}from'./risk.js';
 import{initExport,validateProject}from'./export.js?v=3.4.0';
-import{initAnnex,renderAnnex}from'./annex.js?v=3.4.0';
+import{initAnnex,renderAnnex}from'./annex.js?v=3.5.0';
 import{qs,escapeHtml}from'./ui.js';
 
 let state=loadState();
@@ -33,7 +33,7 @@ async function boot(){
   initProject({state,machines,lifePhases,onChange:changed,onOpen:view=>showView(view,onView)});
   initRisk({state,dangers,components,onChange:changed});
   initExport(state,dangers,components);
-  initAnnex({state,points:annexPoints,onChange:changed});
+  initAnnex({state,points:annexPoints,dangers,onChange:changed});
   renderAll();
   document.documentElement.dataset.appReady='true';
   document.querySelector('#ce-start-warning')?.remove();
