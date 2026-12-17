@@ -2,36 +2,164 @@
   {
     "id": "III-1.1.2",
     "title": "Grundsätze für die Integration der Sicherheit",
-    "note": "Vorläufiger Prüfeintrag; Wortlaut und Zuordnung anhand amtlichen Anhangs III verifizieren."
+    "note": "Vorläufiger Prüfeintrag; Wortlaut und Zuordnung anhand amtlichen Anhangs III verifizieren.",
+    "suggestedHazards": [
+      "12100-K-001",
+      "12100-LP-007",
+      "12100-LP-008",
+      "12100-LP-003",
+      "12100-LP-002",
+      "12100-LP-005",
+      "12100-LP-004",
+      "12100-LP-001",
+      "12100-LP-006"
+    ]
   },
   {
     "id": "III-1.1.3",
     "title": "Materialien und Produkte",
-    "note": "Vorläufiger Prüfeintrag; Wortlaut und Zuordnung anhand amtlichen Anhangs III verifizieren."
+    "note": "Vorläufiger Prüfeintrag; Wortlaut und Zuordnung anhand amtlichen Anhangs III verifizieren.",
+    "suggestedHazards": [
+      "12100-S-002",
+      "12100-S-003",
+      "12100-S-001"
+    ]
   },
   {
     "id": "III-1.2",
     "title": "Steuerungen",
-    "note": "Abschnittsbezogener Prüfeintrag, keine vollständige Untergliederung."
+    "note": "Abschnittsbezogener Prüfeintrag, keine vollständige Untergliederung.",
+    "suggestedHazards": [
+      "12100-C-002",
+      "12100-C-008",
+      "12100-C-007",
+      "12100-C-009",
+      "12100-C-010",
+      "12100-C-006",
+      "12100-C-004",
+      "FB-SF-001",
+      "12100-C-005",
+      "12100-C-001",
+      "12100-C-003",
+      "FB-SF-002",
+      "EU1230-CTRL-001",
+      "EU1230-AI-001"
+    ]
   },
   {
     "id": "III-1.3",
     "title": "Schutzmaßnahmen gegen mechanische Gefährdungen",
-    "note": "Abschnittsbezogener Prüfeintrag, keine vollständige Untergliederung."
+    "note": "Abschnittsbezogener Prüfeintrag, keine vollständige Untergliederung.",
+    "suggestedHazards": [
+      "12100-M-AW-001",
+      "12100-M-AU-001",
+      "FB-M-A-001",
+      "12100-M-BR-001",
+      "12100-M-DR-001",
+      "12100-M-EZ-001",
+      "FB-M-E-001",
+      "FB-M-E-002",
+      "12100-M-IN-001",
+      "FB-M-I-001",
+      "12100-M-Q-001",
+      "12100-M-Q-002",
+      "12100-M-Q-003",
+      "FB-M-Q-001",
+      "FB-M-Q-002",
+      "FB-M-Q-003",
+      "FB-M-Q-004",
+      "FB-M-Q-005",
+      "FB-M-Q-006",
+      "12100-M-SH-001",
+      "FB-M-S-001",
+      "FB-M-S-002",
+      "FB-M-C-001",
+      "12100-M-SC-001",
+      "12100-M-ST-001",
+      "FB-M-W-001",
+      "FB-M-W-002"
+    ]
   },
   {
     "id": "III-1.5",
     "title": "Risiken durch sonstige Gefährdungen",
-    "note": "Abschnittsbezogener Prüfeintrag, keine vollständige Untergliederung."
+    "note": "Abschnittsbezogener Prüfeintrag, keine vollständige Untergliederung.",
+    "suggestedHazards": [
+      "12100-E-001",
+      "FB-E-001",
+      "12100-E-002",
+      "12100-E-004",
+      "12100-E-003",
+      "12100-E-006",
+      "12100-E-005",
+      "12100-S-002",
+      "12100-S-003",
+      "12100-S-001",
+      "12100-L-002",
+      "12100-L-001",
+      "12100-P-003",
+      "12100-P-004",
+      "12100-P-001",
+      "12100-P-002",
+      "12100-V-002",
+      "12100-V-001",
+      "12100-R-002",
+      "12100-R-001",
+      "12100-T-003",
+      "12100-T-001",
+      "12100-T-002"
+    ]
   },
   {
     "id": "III-1.6",
     "title": "Instandhaltung",
-    "note": "Abschnittsbezogener Prüfeintrag, keine vollständige Untergliederung."
+    "note": "Abschnittsbezogener Prüfeintrag, keine vollständige Untergliederung.",
+    "suggestedHazards": [
+      "12100-E-006",
+      "12100-LP-005",
+      "12100-LP-004",
+      "12100-LP-006",
+      "FB-M-W-001",
+      "FB-M-W-002"
+    ]
   },
   {
     "id": "III-1.7",
     "title": "Informationen",
-    "note": "Abschnittsbezogener Prüfeintrag, keine vollständige Untergliederung."
+    "note": "Abschnittsbezogener Prüfeintrag, keine vollständige Untergliederung.",
+    "suggestedHazards": []
+  },
+  {
+    "id": "III-1.1.9",
+    "title": "Schutz gegen Korrumpierung",
+    "note": "Vorläufiger Prüfeintrag; Nummer, Umfang und Zuordnung am amtlichen Rechtstext prüfen.",
+    "suggestedHazards": [
+      "EU1230-DIG-001",
+      "EU1230-DIG-002"
+    ]
+  },
+  {
+    "id": "III-1.4",
+    "title": "Schutzeinrichtungen",
+    "note": "Vorläufiger Prüfeintrag; Nummer, Umfang und Zuordnung am amtlichen Rechtstext prüfen.",
+    "suggestedHazards": [
+      "12100-M-EZ-001",
+      "FB-M-E-001",
+      "FB-M-E-002",
+      "12100-C-005"
+    ]
+  },
+  {
+    "id": "III-1.1.6",
+    "title": "Ergonomie",
+    "note": "Vorläufiger Prüfeintrag; Nummer, Umfang und Zuordnung am amtlichen Rechtstext prüfen.",
+    "suggestedHazards": [
+      "12100-ERG-006",
+      "12100-ERG-002",
+      "12100-ERG-001",
+      "12100-ERG-003",
+      "12100-ERG-005",
+      "12100-ERG-004"
+    ]
   }
 ]
