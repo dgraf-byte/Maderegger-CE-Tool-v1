@@ -3,8 +3,8 @@ import{initNavigation,showView}from'./navigation.js?v=3.3.2';
 import{initProject,renderProjectList}from'./project.js';
 import{renderDashboard}from'./dashboard.js';
 import{initRisk,renderRisk}from'./risk.js';
-import{initExport}from'./export.js';
-import{initAnnex,renderAnnex}from'./annex.js';
+import{initExport,validateProject}from'./export.js?v=3.4.0';
+import{initAnnex,renderAnnex}from'./annex.js?v=3.4.0';
 import{qs,escapeHtml}from'./ui.js';
 
 let state=loadState();
@@ -43,7 +43,7 @@ function renderAll(){
   renderProjectList(state,view=>showView(view,onView));
   renderNorms();renderResidualRisks();renderAnnex();
 }
-function changed(options={}){saveState(state);renderAll();if(!options.silent)renderRisk()}
+function changed(options={}){saveState(state);if(options.annexInput)return;renderAll();if(!options.silent)renderRisk()}
 function onView(view){
   try{
     if(view==='dashboard'&&dangers.length)renderDashboard(state,dangers);
@@ -69,9 +69,8 @@ function renderResidualRisks(){
   p.risk??={};
   const rows=dangers.filter(d=>p.risk?.[d.id]?.answer==='yes'&&(p.risk[d.id].residualRisk||'').trim()).map(d=>({d,r:p.risk[d.id]}));
   host.innerHTML=rows.length?rows.map(({d,r})=>`<article class="residual-item"><strong>${escapeHtml(d.id)} · ${escapeHtml(d.frage)}</strong><p>${escapeHtml(r.residualRisk)}</p><small>${escapeHtml(d.gruppe)} › ${escapeHtml(d.untergruppe)}</small></article>`).join(''):'<div class="empty-state">Noch keine Restrisiken dokumentiert.</div>';
-  const relevant=dangers.filter(d=>p.machineType==='sondermaschine'||!p.machineType||(Array.isArray(d.maschinen)&&d.maschinen.includes(p.machineType)));
-  const incomplete=relevant.filter(d=>{const r=p.risk?.[d.id]||{};return !r.answer||(r.answer==='yes'&&!(r.severity&&r.frequency&&r.possibility&&r.measure&&r.residualSeverity&&r.residualFrequency&&r.residualPossibility))}).length;
-  if(status)status.textContent=incomplete?`Export gesperrt: ${incomplete} relevante Bewertungen sind noch unvollständig.`:'Projektprüfung vollständig – Fachbericht kann exportiert werden.';
+  const result=validateProject(p,dangers);
+  if(status)status.textContent=result.ok?'Gefährdungsbewertungen vollständig – Fachbericht kann exportiert werden. Anhang III bleibt gesondert zu prüfen.':result.message;
 }
 function showBootError(error){
   console.error(error);
