@@ -53,3 +53,10 @@
 ## M3.3.2 – Mobiles Menü und Cache-Korrektur
 - Seitenleiste wird vor weiteren Navigationselementen geschlossen, auch bei nachfolgendem Fehler.
 - Modulimport für Navigation und App versioniert, damit Browser eine alte Navigation nicht weiterverwenden.
+
+
+## M3.4.0 – Eingabestabilität und konsistente Exportprüfung
+- Anhang-III-Freitext speichert ohne Neurendern des Eingabefelds; Fortschritt aktualisiert sich separat.
+- Dokumentenstatus und Export verwenden dieselbe Validierung einschließlich begründeter Gruppenausschlüsse.
+- Keine Exportfreigabe ohne Maschinenart oder verbleibende relevante Gefährdungen.
+- Anhang-III-Pilotliste bleibt ausdrücklich unvollständig; keine CE-Freigabe.
